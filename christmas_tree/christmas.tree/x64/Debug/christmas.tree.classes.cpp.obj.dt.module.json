@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "christmas.tree\\x64\\Debug\\christmas.tree.classes.obj",
+            "outputs": [
+                "christmas.tree\\x64\\Debug\\christmas.tree.classes.cpp.obj.dt.module.json",
+                "christmas.tree\\x64\\Debug\\christmas.tree.classes.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="christmas.tree.vcxproj" Id="668d3b59-ba44-44e9-b879-f531c6b26e26" />
+</Solution>
